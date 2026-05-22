@@ -4,11 +4,13 @@ from fastapi import FastAPI
 from app.api.v1.router import router as v1_router
 from app.db.sqlite import init_db
 from app.services.faq_seeder import seed_faqs
+from app.rag.chroma_client import init_chroma
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     init_db()
     seed_faqs()
+    init_chroma()
     yield
 
 app = FastAPI(
