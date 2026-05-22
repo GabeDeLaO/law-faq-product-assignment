@@ -1,6 +1,6 @@
 from fastapi import APIRouter
 
-from app.api.v1.endpoints import ask
+from app.api.v1.endpoints import ask, logs
 
 router = APIRouter()
 
@@ -10,3 +10,4 @@ def health():
     return {"status": "ok"}
 
 router.include_router(ask.router)
+router.include_router(logs.router)
