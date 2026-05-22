@@ -1,8 +1,14 @@
 [
   {
     "id": "FAQ-001",
+    "title": "Security Deposits",
+    "question": "What is a security deposit?",
+    "answer": "A security deposit is money paid by a tenant to a landlord to cover unpaid rent, property damage, or other lease-related obligations. Specific rules vary by jurisdiction."
+  },
+  {
+    "id": "FAQ-002",
     "title": "Lease Termination",
-    "question": "...",
-    "answer": "..."
+    "question": "Can I terminate my lease early?",
+    "answer": "Early lease termination depends on the lease terms and applicable local law. Some leases allow termination with notice, fees, or qualifying circumstances."
   }
 ]
