@@ -5,9 +5,15 @@ export interface FAQSource {
   score: number
 }
 
+export interface ConversationMessage {
+  role: 'user' | 'assistant'
+  content: string
+}
+
 export interface AskResponse {
   answer: string
   sources: FAQSource[]
+  rewritten_question: string | null
 }
 
 export interface QueryLog {
@@ -33,4 +39,5 @@ export type ChatMessage =
       role: 'assistant'
       content: string
       sources: FAQSource[]
+      rewritten_question?: string | null
     }

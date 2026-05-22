@@ -15,6 +15,14 @@ export const ChatMessage = ({ message }: ChatMessageProps) => {
   ) : (
     <div className='flex justify-start'>
       <div className='max-w-2xl space-y-3 w-full'>
+        {message.rewritten_question && (
+          <div className='text-xs text-gray-500 italic px-1'>
+            Searched for:{' '}
+            <span className='text-gray-600 not-italic'>
+              "{message.rewritten_question}"
+            </span>
+          </div>
+        )}
         <div className='bg-white border border-gray-200 rounded-2xl rounded-bl-md px-4 py-3'>
           <p className='text-gray-900 whitespace-pre-wrap leading-relaxed'>
             {message.content}

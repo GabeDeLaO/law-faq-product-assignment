@@ -1,4 +1,4 @@
-import type { AskResponse, LogsResponse } from './types'
+import type { AskResponse, LogsResponse, ConversationMessage } from './types'
 
 const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
@@ -30,10 +30,13 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   return response.json()
 }
 
-export async function askQuestion(question: string): Promise<AskResponse> {
+export async function askQuestion(
+  question: string,
+  history: ConversationMessage[] = []
+): Promise<AskResponse> {
   return request<AskResponse>('/api/v1/ask', {
     method: 'POST',
-    body: JSON.stringify({ question }),
+    body: JSON.stringify({ question, history }),
   })
 }
 

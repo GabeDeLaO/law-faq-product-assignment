@@ -3,7 +3,10 @@ import { useEffect, useRef, useState } from 'react'
 import { ChatInput } from '../components/ChatInput'
 import { ChatMessage } from '../components/ChatMessage'
 import { askQuestion, ApiError } from '../lib/api'
-import type { ChatMessage as ChatMessageType } from '../lib/types'
+import type {
+  ChatMessage as ChatMessageType,
+  ConversationMessage,
+} from '../lib/types'
 
 export const ChatPage = () => {
   const [messages, setMessages] = useState<ChatMessageType[]>([])
@@ -16,22 +19,29 @@ export const ChatPage = () => {
   }, [messages, isLoading])
 
   const handleAsk = async (question: string) => {
+    const history: ConversationMessage[] = messages.map(msg => ({
+      role: msg.role,
+      content: msg.content,
+    }))
+
     const userMessage: ChatMessageType = {
       id: crypto.randomUUID(),
       role: 'user',
       content: question,
     }
+
     setMessages(prev => [...prev, userMessage])
     setIsLoading(true)
     setError(null)
 
     try {
-      const response = await askQuestion(question)
+      const response = await askQuestion(question, history)
       const assistantMessage: ChatMessageType = {
         id: crypto.randomUUID(),
         role: 'assistant',
         content: response.answer,
         sources: response.sources,
+        rewritten_question: response.rewritten_question,
       }
       setMessages(prev => [...prev, assistantMessage])
     } catch (err) {
