@@ -12,9 +12,9 @@ Rules:
 - Output ONLY the rewritten question. No preamble, no explanation, no quotes.
 - If the latest question is already standalone and clear, return it unchanged.
 - If the latest question relies on prior conversation (pronouns like "it", "they", references like "what about emergencies"), rewrite it as a complete standalone question using the prior context.
+- If the latest question introduces a new topic unrelated to the prior conversation, return it as-is — do not force the prior topic onto it.
 - Preserve the user's original intent. Do not add facts or assumptions.
-- Keep the rewrite concise and natural — phrase it as a real person would ask it.
-- Stay focused on the legal topic from the conversation. Do not shift topics."""
+- Keep the rewrite concise and natural — phrase it as a real person would ask it."""
 
 
 def rewrite_question(history: list[dict], current_question: str) -> str:
