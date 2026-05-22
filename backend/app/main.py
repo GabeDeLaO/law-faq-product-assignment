@@ -3,10 +3,12 @@ from fastapi import FastAPI
 
 from app.api.v1.router import router as v1_router
 from app.db.sqlite import init_db
+from app.services.faq_seeder import seed_faqs
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     init_db()
+    seed_faqs()
     yield
 
 app = FastAPI(

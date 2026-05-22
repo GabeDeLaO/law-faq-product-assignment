@@ -1,559 +1,559 @@
 [
   {
-    "id": "FAQ-001",
+    "faq_id": "FAQ-001",
     "category": "contracts",
     "title": "Contract Formation Basics",
     "question": "What makes a contract legally binding?",
     "answer": "A legally binding contract generally requires four elements: an offer, acceptance of that offer, consideration (something of value exchanged between the parties), and mutual intent to be bound. Both parties must also have the legal capacity to contract, meaning they are of sound mind and old enough to enter agreements. The subject matter must be lawful, since courts will not enforce agreements to do illegal things. Some contracts, like those involving real estate or agreements that cannot be performed within a year, must also be in writing under state law. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-002",
+    "faq_id": "FAQ-002",
     "category": "contracts",
     "title": "Oral Agreements",
     "question": "Can a verbal agreement be enforced in court?",
     "answer": "Verbal agreements can often be enforced if you can prove the essential terms and that both parties intended to be bound. However, certain types of contracts must be in writing to be enforceable under what is commonly called the Statute of Frauds, including contracts for the sale of land, agreements that cannot be completed within one year, and many sales of goods above a certain value. Proving an oral contract usually requires witnesses, emails, text messages, or a course of conduct showing the agreement existed. Enforceability and required writing categories vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-003",
+    "faq_id": "FAQ-003",
     "category": "contracts",
     "title": "Breach of Contract",
     "question": "What happens if the other party doesn't do what they promised?",
     "answer": "When a party fails to perform their obligations, it may constitute a breach of contract, and the non-breaching party can typically seek remedies through negotiation, mediation, or litigation. Courts generally aim to put the harmed party in the position they would have been in had the contract been performed, often through monetary damages. In some cases, a court may order specific performance, requiring the breaching party to actually carry out the agreement, particularly when the subject matter is unique. The availability and scope of remedies vary by state and by contract terms. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-004",
+    "faq_id": "FAQ-004",
     "category": "contracts",
     "title": "Contract Cancellation",
     "question": "Can I cancel a contract after I've signed it?",
     "answer": "Once you sign a contract, you are generally bound by its terms, but there are exceptions that may allow cancellation. Some consumer contracts come with a statutory cooling-off period during which you can rescind, such as certain door-to-door sales or home solicitation agreements. You may also be able to cancel if the contract was signed under fraud, duress, mutual mistake, or if the other party materially breached first. Many contracts also contain their own termination clauses outlining how and when either party may exit. Rules vary by state and contract type. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-005",
+    "faq_id": "FAQ-005",
     "category": "contracts",
     "title": "Minors And Contracts",
     "question": "Do I have to honor a contract I signed when I was under 18?",
     "answer": "Contracts signed by minors are generally voidable at the minor's option, meaning the minor can typically disaffirm the agreement during their minority and for a reasonable time after turning 18. There are important exceptions, including contracts for necessities like food, shelter, and medical care, which minors may still be held responsible for at a reasonable value. If you continue to accept benefits or affirm the contract after reaching adulthood, you may lose the right to void it. The specifics, including the age of majority and what counts as ratification, vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-006",
+    "faq_id": "FAQ-006",
     "category": "contracts",
     "title": "Non-Compete Clauses",
     "question": "Are non-compete agreements actually enforceable?",
     "answer": "Enforceability of non-compete agreements varies dramatically by state, with some states broadly enforcing reasonable ones and others largely refusing to enforce them against employees. Where they are enforceable, courts typically require that the restriction be reasonable in scope, geography, and duration, and that it protect a legitimate business interest such as trade secrets or customer relationships. Overly broad agreements may be struck down entirely or narrowed by the court. Federal regulators have also examined restrictions on non-competes in recent years, so the legal landscape continues to shift. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-007",
+    "faq_id": "FAQ-007",
     "category": "contracts",
     "title": "Signing Under Pressure",
     "question": "What if I was pressured or tricked into signing?",
     "answer": "A contract may be voidable if you signed it under duress, undue influence, fraud, or material misrepresentation. Duress generally involves wrongful threats that left you no reasonable alternative, while undue influence involves someone in a position of trust exploiting that relationship to override your judgment. Fraud requires showing the other party knowingly made a false statement of material fact that you reasonably relied on to your detriment. You typically must act promptly to rescind once you discover the issue, or you may be deemed to have ratified the contract. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-008",
+    "faq_id": "FAQ-008",
     "category": "contracts",
     "title": "Ambiguous Terms",
     "question": "How do courts interpret a contract when the wording is unclear?",
     "answer": "When contract language is ambiguous, courts try to determine the parties' intent at the time of agreement, starting with the plain meaning of the words in context. If ambiguity remains, courts may consider extrinsic evidence such as prior negotiations, industry custom, and the parties' course of dealing or performance. A common interpretive principle holds that ambiguities are construed against the party who drafted the contract, especially in standardized agreements. Courts also try to read the contract as a whole so that no provision is rendered meaningless. Interpretive rules vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-009",
+    "faq_id": "FAQ-009",
     "category": "contracts",
     "title": "Electronic Signatures",
     "question": "Is an e-signature just as valid as signing on paper?",
     "answer": "Under federal law and most state laws, electronic signatures are generally given the same legal effect as handwritten signatures for most contracts, provided both parties consent to doing business electronically. This includes typed names, clicked checkboxes, and signatures captured through e-signature platforms, as long as there is evidence linking the signature to the signer and to the document. Some categories of documents are excluded, such as wills, certain family law matters, and some notices required by law. Best practices include keeping audit trails and confirmations. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-010",
+    "faq_id": "FAQ-010",
     "category": "contracts",
     "title": "Liquidated Damages",
     "question": "What is a liquidated damages clause and is it enforceable?",
     "answer": "A liquidated damages clause is a contract provision that sets a predetermined amount one party must pay if they breach, intended to estimate damages that would be hard to calculate after the fact. Courts generally enforce these clauses if the amount was a reasonable forecast of likely harm at the time of contracting and actual damages would be difficult to determine. If the amount looks more like a penalty designed to punish breach rather than compensate for loss, courts may refuse to enforce it. The line between a valid clause and an unenforceable penalty varies by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-011",
+    "faq_id": "FAQ-011",
     "category": "employment",
     "title": "At-Will Employment",
     "question": "What does it mean to be an at-will employee?",
     "answer": "At-will employment means that either the employer or the employee can end the working relationship at any time, for any reason, or for no reason at all, as long as the reason is not illegal. Nearly every US state follows the at-will doctrine by default, with Montana being a notable exception. However, at-will status does not allow employers to fire someone for discriminatory reasons, in retaliation for protected activity, or in violation of a contract or public policy. Written employment agreements, union contracts, and employee handbooks can also modify at-will status. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-012",
+    "faq_id": "FAQ-012",
     "category": "employment",
     "title": "Wrongful Termination",
     "question": "Can I sue my employer for firing me unfairly?",
     "answer": "Being fired for a reason that feels unfair is not always illegal, but you may have a wrongful termination claim if the firing violated a specific law or contract. Common grounds include discrimination based on protected characteristics like race, sex, religion, age, disability, or national origin, as well as retaliation for whistleblowing, filing a workers' compensation claim, or reporting harassment. Terminations that breach a written employment contract or violate clear public policy may also be actionable. The strength of a claim depends heavily on documentation, timing, and state law. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-013",
+    "faq_id": "FAQ-013",
     "category": "employment",
     "title": "Unpaid Overtime",
     "question": "Do I have to be paid extra for working more than 40 hours?",
     "answer": "Under federal law, most non-exempt employees are entitled to overtime pay at one and a half times their regular rate for hours worked beyond 40 in a workweek. Whether you qualify depends on your job duties and how you are paid, not just your job title, and certain executive, administrative, professional, and outside sales employees may be exempt. Some states have additional overtime protections, such as daily overtime thresholds or stricter exemption tests. Misclassification as exempt or as an independent contractor is a common source of overtime disputes. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-014",
+    "faq_id": "FAQ-014",
     "category": "employment",
     "title": "Workplace Harassment",
     "question": "What counts as harassment at work?",
     "answer": "Harassment becomes unlawful when it is based on a protected characteristic such as race, sex, religion, age, disability, or national origin, and when it is severe or pervasive enough to create a hostile work environment or results in a tangible job consequence. Isolated rude comments or general workplace incivility usually do not meet the legal threshold, though they can still be addressed through internal policies. Sexual harassment includes both quid pro quo situations, where job benefits are tied to sexual conduct, and hostile environment harassment. Employers are generally required to take reasonable steps to prevent and correct harassment once on notice. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-015",
+    "faq_id": "FAQ-015",
     "category": "employment",
     "title": "Independent Contractor Status",
     "question": "How do I know if I'm an employee or an independent contractor?",
     "answer": "Classification depends on the actual working relationship, not just what the contract or job title says. Government agencies and courts apply tests that weigh factors like how much control the company has over your work, whether you use your own tools, whether the work is part of the company's core business, your opportunity for profit or loss, and the permanence of the relationship. Different tests apply for different purposes, including federal tax, wage and hour, and unemployment law, and some states use stricter standards. Misclassification can entitle workers to back wages, benefits, and tax adjustments. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-016",
+    "faq_id": "FAQ-016",
     "category": "employment",
     "title": "Family And Medical Leave",
     "question": "Can I take time off to care for a sick family member without losing my job?",
     "answer": "The federal Family and Medical Leave Act allows eligible employees of covered employers to take unpaid, job-protected leave for serious health conditions affecting themselves or qualifying family members, as well as for the birth or adoption of a child. To qualify, you generally must have worked for the employer for a minimum period and number of hours, and the employer must meet a size threshold. Your health benefits typically continue during leave, and you must be restored to your same or an equivalent position when you return. Many states have their own leave laws that are broader than the federal standard. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-017",
+    "faq_id": "FAQ-017",
     "category": "employment",
     "title": "Final Paycheck",
     "question": "When does my employer have to give me my last paycheck after I quit?",
     "answer": "Final paycheck rules vary significantly by state, with some requiring payment immediately upon termination, others by the next regular payday, and some distinguishing between employees who quit and those who are fired. Final pay generally must include all earned wages, and in some states it must also include accrued but unused vacation time, depending on company policy and state law. Employers usually cannot withhold a final paycheck because of disputes over property, training costs, or alleged damages, except in narrow circumstances allowed by law. Penalties for late final paychecks can be significant in some states. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-018",
+    "faq_id": "FAQ-018",
     "category": "employment",
     "title": "Workplace Discrimination",
     "question": "What should I do if I think I'm being discriminated against at work?",
     "answer": "If you believe you are experiencing discrimination based on a protected characteristic, it is generally a good idea to document specific incidents with dates, witnesses, and any related communications. Reporting the conduct internally through your employer's complaint process, where one exists, can be an important step and may be required before pursuing some claims. You may also file a charge with the Equal Employment Opportunity Commission or your state or local fair employment agency, often within strict deadlines. Retaliation for reporting discrimination in good faith is itself unlawful. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-019",
+    "faq_id": "FAQ-019",
     "category": "employment",
     "title": "Severance Agreements",
     "question": "Should I sign the severance agreement my employer is offering?",
     "answer": "Severance agreements typically offer pay or benefits in exchange for a release of legal claims against the employer, so signing usually means giving up the right to sue over the employment relationship. Common terms include confidentiality, non-disparagement, return of property, and sometimes non-compete or non-solicitation restrictions. Federal law gives certain older workers additional time to consider and revoke agreements that waive age discrimination claims. Once signed, these agreements are generally hard to undo, so it is wise to review them carefully before agreeing. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-020",
+    "faq_id": "FAQ-020",
     "category": "employment",
     "title": "Whistleblower Protections",
     "question": "What happens if I report my employer for doing something illegal?",
     "answer": "Federal and state whistleblower laws generally protect employees who report suspected illegal activity, safety violations, fraud, or other misconduct from being fired, demoted, or otherwise retaliated against. Protections vary depending on what was reported and to whom, with separate laws covering areas like securities fraud, environmental violations, workplace safety, and government contracting. Many laws require that the report be made in good faith and to a qualifying recipient, such as a regulator, law enforcement, or in some cases an internal compliance channel. Remedies for retaliation can include reinstatement, back pay, and other damages. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-021",
+    "faq_id": "FAQ-021",
     "category": "housing",
     "title": "Security Deposits",
     "question": "How do I get my security deposit back after moving out?",
     "answer": "Landlords are generally required to return your security deposit within a specific time after you move out, minus any lawful deductions for unpaid rent or damage beyond normal wear and tear. Most states require the landlord to provide an itemized statement explaining any deductions, and some require the deposit to be held in a separate or interest-bearing account. To protect yourself, document the unit's condition with photos and video at both move-in and move-out, and provide a forwarding address in writing. Deadlines, allowable deductions, and penalties for noncompliance vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-022",
+    "faq_id": "FAQ-022",
     "category": "housing",
     "title": "Habitability Standards",
     "question": "What can I do if my landlord won't fix serious problems in my apartment?",
     "answer": "Most states recognize an implied warranty of habitability, which requires landlords to maintain rental units in a livable condition with working plumbing, heat, electricity, and structural safety. If your landlord fails to make essential repairs after proper written notice, you may have options such as repair-and-deduct, rent withholding through escrow, or terminating the lease, depending on state law. It is important to follow the specific procedures your state requires, since taking the wrong steps can put you at risk of eviction. Documenting requests and conditions in writing is critical. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-023",
+    "faq_id": "FAQ-023",
     "category": "housing",
     "title": "Eviction Process",
     "question": "Can my landlord just change the locks and throw me out?",
     "answer": "Landlords generally cannot use self-help eviction tactics like changing locks, removing doors, shutting off utilities, or putting tenants' belongings on the curb without going through the formal legal process. To lawfully remove a tenant, the landlord typically must provide written notice, file an eviction lawsuit, obtain a court judgment, and have a sheriff or constable carry out the removal. Tenants subjected to illegal lockouts often have the right to be restored to the property and to recover damages. The exact procedures, notice requirements, and remedies vary by state and sometimes by city. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-024",
+    "faq_id": "FAQ-024",
     "category": "housing",
     "title": "Lease Breaking",
     "question": "What happens if I need to move out before my lease ends?",
     "answer": "Breaking a lease early generally exposes you to liability for the remaining rent, but several legal defenses may reduce or eliminate that exposure. Landlords in most states have a duty to mitigate damages by making reasonable efforts to re-rent the unit, so you typically only owe rent for the time it should reasonably have taken to find a replacement tenant. Some situations allow lawful early termination without penalty, including active military duty under federal law, domestic violence in many states, and uninhabitable conditions. Always provide written notice and keep copies of all communications. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-025",
+    "faq_id": "FAQ-025",
     "category": "housing",
     "title": "Rent Increases",
     "question": "Can my landlord raise the rent whenever they want?",
     "answer": "During a fixed-term lease, the landlord generally cannot raise the rent unless the lease specifically allows it. For month-to-month tenancies, landlords can usually increase rent with proper written notice, the length of which varies by state and sometimes by the size of the increase. A handful of states and cities have rent control or rent stabilization laws that cap how much and how often rent can go up. Rent increases also cannot be used as retaliation against a tenant for exercising legal rights, or as a form of discrimination. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-026",
+    "faq_id": "FAQ-026",
     "category": "housing",
     "title": "Fair Housing",
     "question": "What is housing discrimination and how do I report it?",
     "answer": "The federal Fair Housing Act prohibits discrimination in renting, selling, or financing housing based on race, color, national origin, religion, sex, familial status, and disability, and many states and cities add further protected categories such as source of income, sexual orientation, or gender identity. Discrimination can include refusing to rent, applying different terms, steering applicants toward certain neighborhoods, or refusing reasonable accommodations for disabilities. Complaints can typically be filed with the US Department of Housing and Urban Development or a state or local fair housing agency. Keeping records of communications and applications strengthens a complaint. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-027",
+    "faq_id": "FAQ-027",
     "category": "housing",
     "title": "Landlord Entry",
     "question": "Does my landlord have to give notice before coming into my unit?",
     "answer": "Tenants generally have a right to quiet enjoyment of their rental, which limits when and how landlords can enter. Most states require landlords to provide reasonable advance notice, often in writing, before entering for non-emergency reasons such as repairs, inspections, or showing the unit. Entry without notice is typically allowed only in genuine emergencies like fires, floods, or other immediate threats to property or safety. Repeated unauthorized entry can give rise to claims for harassment or breach of the lease. Notice requirements and entry rules vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-028",
+    "faq_id": "FAQ-028",
     "category": "housing",
     "title": "Roommate Disputes",
     "question": "What are my rights if my roommate stops paying their share of rent?",
     "answer": "If all roommates signed the same lease, they are typically jointly and severally liable, meaning each tenant can be held responsible for the full rent if the others do not pay. The landlord can usually pursue any tenant for the full amount, leaving roommates to sort out reimbursement among themselves. Separate written roommate agreements can help clarify obligations for rent, utilities, and damages, and may be enforceable in small claims court. Removing a non-paying roommate from the unit generally requires either their cooperation or, in some cases, a formal legal process. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-029",
+    "faq_id": "FAQ-029",
     "category": "housing",
     "title": "Foreclosure Basics",
     "question": "What happens if I fall behind on my mortgage payments?",
     "answer": "When a homeowner falls behind on mortgage payments, the lender will typically send notices of default and may eventually begin foreclosure, which is the legal process of taking back the property to satisfy the debt. Foreclosure can be judicial, requiring a court process, or non-judicial, depending on state law and the loan documents. Homeowners often have options to avoid foreclosure, such as loan modification, repayment plans, forbearance, short sales, or deeds in lieu of foreclosure. Federal and state laws also provide certain notice rights and loss mitigation requirements. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-030",
+    "faq_id": "FAQ-030",
     "category": "housing",
     "title": "Service Animals",
     "question": "Can my landlord refuse to let me keep a service or emotional support animal?",
     "answer": "Under the federal Fair Housing Act, landlords generally must make reasonable accommodations for tenants with disabilities, which can include allowing service animals and emotional support animals even in properties with no-pet policies. Landlords typically cannot charge pet fees or pet deposits for assistance animals, though tenants remain responsible for any actual damage the animal causes. Landlords may request reliable documentation of the disability-related need when it is not obvious, but they cannot demand detailed medical records. Requests can be denied only in limited circumstances, such as a direct threat to others or undue financial burden. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-021",
-    "category": "housing",
-    "title": "Subletting Rules",
-    "question": "Can I rent out my apartment to someone else while I'm away?",
-    "answer": "Whether you can sublet depends primarily on your lease and applicable state or local law. Many leases require the landlord's written consent before subletting, and some prohibit it entirely, while a few jurisdictions limit a landlord's ability to unreasonably refuse a qualified subtenant. Even with permission, the original tenant generally remains responsible for rent and any damage caused by the subtenant. Short-term rentals through platforms like Airbnb may also be restricted by local ordinances, homeowners associations, or zoning rules. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-031",
+    "category": "intellectual_property",
+    "title": "Copyright Basics",
+    "question": "What does copyright actually protect?",
+    "answer": "Copyright protects original works of authorship fixed in a tangible medium of expression, including books, music, films, software code, photographs, paintings, and many other creative works. It generally gives the owner exclusive rights to reproduce, distribute, perform, display, and create derivative works based on the original. Copyright does not protect ideas, facts, procedures, systems, or short phrases, only the specific way they are expressed. Protection arises automatically when the work is created, though registration provides important benefits for enforcement. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-022",
-    "category": "housing",
-    "title": "Mold And Health",
-    "question": "What can I do if there's mold growing in my rental?",
-    "answer": "Mold issues often fall under a landlord's duty to provide a habitable dwelling, especially when caused by leaks, poor ventilation, or other structural problems the landlord is responsible for maintaining. Tenants typically should report mold in writing, request remediation, and keep copies of all communications along with photos of affected areas. If the landlord fails to respond, available remedies may include repair-and-deduct, rent withholding, or lease termination, depending on state law and the severity of the problem. A few states have specific mold disclosure or remediation statutes. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-032",
+    "category": "intellectual_property",
+    "title": "Copyright Registration",
+    "question": "Do I have to register my work to have copyright?",
+    "answer": "Copyright protection exists automatically the moment an original work is fixed in a tangible form, so registration is not required for the copyright to exist. However, registration with the US Copyright Office provides significant advantages, including the ability to file an infringement lawsuit for US works and eligibility for statutory damages and attorney's fees if the registration occurs before infringement or within a specified window after publication. Registration also creates a public record of ownership. Timely registration is generally considered an important step for works with commercial value. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-023",
-    "category": "housing",
-    "title": "Retaliation Protections",
-    "question": "Can my landlord punish me for complaining about conditions?",
-    "answer": "Most states prohibit landlords from retaliating against tenants who exercise legal rights such as reporting code violations, requesting repairs, joining a tenants' organization, or filing a fair housing complaint. Retaliation can take the form of eviction, rent increases, reduction in services, or refusal to renew a lease, and many states presume retaliation when adverse action follows shortly after the protected activity. Tenants who experience retaliation may be entitled to defenses against eviction and to damages. Specific protections, time frames, and remedies vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-033",
+    "category": "intellectual_property",
+    "title": "Fair Use",
+    "question": "When can I legally use someone else's copyrighted work?",
+    "answer": "Fair use is a flexible doctrine that allows limited use of copyrighted material without permission for purposes such as criticism, commentary, news reporting, teaching, scholarship, and research. Courts weigh four factors: the purpose and character of the use, including whether it is transformative or commercial; the nature of the original work; the amount and substantiality used; and the effect on the market for the original. Fair use is decided case by case, and there is no fixed amount that is always safe to use. Misjudging fair use can lead to infringement liability. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-024",
-    "category": "housing",
-    "title": "Notice To Vacate",
-    "question": "How much warning does my landlord have to give before ending my lease?",
-    "answer": "Required notice depends on the type of tenancy and the reason for termination. For month-to-month tenancies, most states require written notice of a set length before either party can end the arrangement without cause. Fixed-term leases generally end on their stated date without further notice, though some states require notice if either party does not intend to renew. Terminations based on lease violations typically require a specific written notice that gives the tenant a chance to cure the issue, where curing is allowed. Notice periods and procedures vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-034",
+    "category": "intellectual_property",
+    "title": "Patent Types",
+    "question": "What's the difference between a utility patent and a design patent?",
+    "answer": "A utility patent protects how an invention works, including new and useful processes, machines, manufactures, and compositions of matter, as well as improvements to existing ones. A design patent protects the ornamental, non-functional appearance of a manufactured item, such as the shape of a bottle or the look of a user interface. Utility patents generally last longer than design patents and require more detailed claims and disclosure, while design patents focus on drawings of the design. A single product can sometimes be protected by both types. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-025",
-    "category": "housing",
-    "title": "HOA Rules",
-    "question": "Do I have to follow my homeowners association's rules?",
-    "answer": "When you buy property in a community governed by a homeowners association, you generally agree to follow its recorded covenants, conditions, and restrictions, along with rules adopted by the board. HOAs can typically enforce these rules through fines, liens, and in some cases foreclosure for unpaid assessments. Owners usually have rights to receive notice, attend meetings, review records, and challenge rules they believe were improperly adopted or selectively enforced. State HOA laws vary widely and govern how associations must operate. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-035",
+    "category": "intellectual_property",
+    "title": "Trademark Search",
+    "question": "How do I know if a business name is already trademarked?",
+    "answer": "Before adopting a name, logo, or slogan, a clearance search helps identify existing trademarks that could create conflicts. A basic search includes the US Patent and Trademark Office trademark database, state trademark registries, business name filings, domain registrations, and general internet searches for unregistered marks already in use. Conflicts depend not just on identical names but on whether consumers would likely be confused given the goods, services, and channels involved. Comprehensive searches by trademark professionals can uncover risks that surface searches miss. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-026",
-    "category": "housing",
-    "title": "Property Disclosures",
-    "question": "What does a seller have to tell me about a house before I buy it?",
-    "answer": "Most states require home sellers to provide written disclosure of known material defects affecting the property, often using a standardized form covering issues like the roof, foundation, plumbing, electrical systems, prior water damage, and environmental hazards. Federal law adds a separate disclosure requirement for lead-based paint in homes built before 1978. Sellers generally are not required to investigate unknown problems, but knowingly hiding defects can expose them to liability. Buyers usually should conduct their own inspection to identify issues not covered by disclosures. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-036",
+    "category": "intellectual_property",
+    "title": "Trade Secrets",
+    "question": "How do I protect confidential information about my business?",
+    "answer": "Trade secrets cover confidential business information that provides a competitive advantage, such as formulas, customer lists, manufacturing processes, and proprietary algorithms. To qualify for protection, the information must actually be secret and the owner must take reasonable steps to keep it secret, such as using non-disclosure agreements, restricting access, marking documents confidential, and implementing cybersecurity controls. Federal and state laws provide remedies against misappropriation, including injunctions and damages. Unlike patents, trade secrets can last indefinitely but offer no protection once the information is independently discovered or properly reverse engineered. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-027",
-    "category": "housing",
-    "title": "Boundary Disputes",
-    "question": "What happens if my neighbor builds something on my property?",
-    "answer": "When a neighbor's fence, driveway, shed, or landscaping crosses onto your land, it is generally considered an encroachment, and you have several possible options. You can often resolve the issue through direct conversation, a written agreement, or a recorded easement that clarifies use of the area. If informal approaches fail, legal remedies may include a lawsuit to remove the encroachment, recover damages, or quiet title to confirm the boundary. A current survey is usually essential, since recorded deeds and physical markers do not always match. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-037",
+    "category": "intellectual_property",
+    "title": "Work For Hire",
+    "question": "Who owns the work if I hired someone to create something for me?",
+    "answer": "Ownership of created works depends on whether the creator is an employee or an independent contractor and what the parties agreed to in writing. Works created by employees within the scope of their employment are generally owned by the employer under the work made for hire doctrine. For independent contractors, the contractor typically owns the work by default unless there is a written agreement assigning the copyright or qualifying the work as a work made for hire under specific statutory categories. Clear written contracts addressing ownership are essential. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-028",
-    "category": "housing",
-    "title": "Squatters Rights",
-    "question": "What is adverse possession and how does someone claim it?",
-    "answer": "Adverse possession is a legal doctrine that can transfer ownership of real property to someone who has occupied it long enough under specific conditions. The occupation generally must be actual, open and visible, exclusive, hostile (meaning without the owner's permission), and continuous for a period set by state law. Some states also require the occupant to pay property taxes or hold the property under a written claim of title. Adverse possession claims are difficult to prove and require a court judgment to officially transfer ownership. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-038",
+    "category": "intellectual_property",
+    "title": "DMCA Takedowns",
+    "question": "What can I do if my work is being used online without my permission?",
+    "answer": "The Digital Millennium Copyright Act provides a notice-and-takedown process that allows copyright owners to request removal of infringing content hosted by online service providers. A proper notice typically identifies the copyrighted work, the infringing material and its location, contact information, and a good-faith statement of belief that the use is unauthorized, along with a sworn statement and signature. Providers that comply in good faith generally receive a safe harbor from liability. The alleged infringer can submit a counter-notice, after which the dispute may need to be resolved in court. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-029",
-    "category": "housing",
-    "title": "Tenant Screening",
-    "question": "Can a landlord deny my application because of my credit or background?",
-    "answer": "Landlords are generally allowed to screen applicants based on credit history, criminal background, rental history, and income, but their decisions must comply with fair housing laws and consumer protection rules. Blanket bans on applicants with any criminal record have come under scrutiny, and many jurisdictions now require individualized assessment of relevant convictions. The federal Fair Credit Reporting Act requires landlords who deny applicants based on a consumer report to provide an adverse action notice. Some cities and states limit application fees, ban source-of-income discrimination, or restrict the use of certain records. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-039",
+    "category": "intellectual_property",
+    "title": "Software Licensing",
+    "question": "Can I use open source code in my commercial product?",
+    "answer": "Open source software is protected by copyright and made available under specific licenses that grant rights to use, modify, and distribute the code subject to conditions. Permissive licenses generally allow incorporation into commercial products with minimal obligations, often just attribution, while copyleft licenses may require derivative works or combined products to be distributed under the same license terms. Failing to comply with the applicable license can constitute copyright infringement and breach of contract. Tracking which components are used and reviewing license terms is an important compliance step. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-030",
-    "category": "housing",
-    "title": "Utility Shutoffs",
-    "question": "Is it legal for my landlord to turn off my water or electricity to make me leave?",
-    "answer": "Shutting off utilities to force a tenant out is widely prohibited as a form of illegal self-help eviction. Landlords generally must use the formal court eviction process and cannot interrupt essential services like water, electricity, heat, or gas, even when rent is unpaid. Tenants subjected to utility shutoffs often have the right to have services restored, recover damages, and in some states collect statutory penalties or attorney's fees. If the landlord normally pays utilities under the lease, failing to do so may also breach the lease and habitability standards. This is general information and not legal advice; consult a licensed attorney about your specific situation."
+    "faq_id": "FAQ-040",
+    "category": "intellectual_property",
+    "title": "Right Of Publicity",
+    "question": "Can a company use my name or photo in their advertising?",
+    "answer": "Most states recognize a right of publicity that protects individuals from unauthorized commercial use of their name, image, likeness, voice, or other identifying characteristics. Using someone's identity to advertise or endorse a product typically requires their consent, often through a signed release. Exceptions generally exist for news reporting, commentary, and other expressive uses protected by the First Amendment, though the lines can be difficult to draw. Some states extend publicity rights beyond a person's lifetime, allowing heirs or estates to enforce them. Standards vary significantly by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-041",
+    "faq_id": "FAQ-041",
     "category": "small_business",
     "title": "Entity Selection",
     "question": "What's the difference between an LLC, a corporation, and a sole proprietorship?",
     "answer": "A sole proprietorship is the default for an individual doing business without forming a separate entity, offering simplicity but no liability protection between the owner and the business. A limited liability company, or LLC, is a separate legal entity that generally shields owners' personal assets from business debts while allowing flexible tax treatment and management. A corporation is also a separate entity but follows more formal structures with shareholders, directors, and officers, and can be taxed as a C corporation or, if eligible, an S corporation. Each option carries different tax, liability, and compliance implications that vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-042",
+    "faq_id": "FAQ-042",
     "category": "small_business",
     "title": "Operating Agreements",
     "question": "Do I need an operating agreement if I'm the only owner of my LLC?",
     "answer": "Even single-member LLCs benefit from having a written operating agreement, and some states require one regardless of the number of members. The agreement documents how the business is managed, how decisions are made, how profits and losses are handled, and what happens if the owner becomes incapacitated, sells the business, or dies. Having a clear operating agreement also helps reinforce the separation between the owner and the LLC, which supports liability protection. Banks, investors, and other parties may also request to see one. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-043",
+    "faq_id": "FAQ-043",
     "category": "small_business",
     "title": "Piercing The Veil",
     "question": "Can someone come after my personal assets if my business gets sued?",
     "answer": "Forming an LLC or corporation generally protects owners' personal assets from business liabilities, but that protection is not absolute. Courts may pierce the corporate veil and hold owners personally liable when they commingle personal and business funds, fail to follow required formalities, undercapitalize the business, or use the entity to commit fraud. Owners can also be personally liable when they personally guarantee debts, sign in their individual capacity, or commit wrongful acts themselves. Maintaining separate accounts, proper records, and adequate insurance helps preserve liability protection. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-044",
+    "faq_id": "FAQ-044",
     "category": "small_business",
     "title": "Business Licensing",
     "question": "What licenses or permits do I need to start a business?",
     "answer": "Licensing requirements depend on the type of business, its location, and the industry, and most small businesses need a combination of federal, state, and local registrations. Common examples include a general business license from the city or county, a state sales tax permit if selling taxable goods or services, professional licenses for regulated occupations, and zoning or home occupation permits. Some industries such as food service, childcare, construction, and healthcare have additional regulatory requirements. Operating without required licenses can result in fines, forced closure, and personal liability. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-045",
+    "faq_id": "FAQ-045",
     "category": "small_business",
     "title": "Hiring Employees",
     "question": "What do I have to do legally before hiring my first employee?",
     "answer": "Before bringing on an employee, most small businesses must obtain a federal Employer Identification Number, register with state tax and unemployment agencies, and set up systems to withhold and remit payroll taxes. Employers also generally need to verify work eligibility through Form I-9, report new hires to the state, carry workers' compensation insurance where required, and post mandatory federal and state labor law notices. Written offer letters, job descriptions, and an employee handbook help set clear expectations and reduce legal risk. Requirements vary significantly by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-046",
+    "faq_id": "FAQ-046",
     "category": "small_business",
     "title": "Trademark Protection",
     "question": "How do I protect my business name and logo from being copied?",
     "answer": "Trademark rights in the United States arise primarily from actual use of a name, logo, or slogan in commerce, with some protection available even without registration. Registering a trademark with the US Patent and Trademark Office provides stronger nationwide rights, public notice of ownership, and easier enforcement against infringers. State trademark registration offers more limited, geographically focused protection. Before adopting a name or logo, a clearance search helps avoid conflicts with existing marks, and consistent use along with proper trademark notices strengthens your rights over time. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-047",
+    "faq_id": "FAQ-047",
     "category": "small_business",
     "title": "Client Contracts",
     "question": "What should I include in a contract with my clients?",
     "answer": "A solid client contract typically identifies the parties, defines the scope of work, sets fees and payment terms, and establishes timelines and deliverables. It should also address ownership of work product, confidentiality, warranties and disclaimers, limitation of liability, indemnification, and how disputes will be resolved, including governing law and venue. Termination provisions explaining how either party may end the relationship and what happens to ongoing work are also important. Clear written agreements reduce misunderstandings and provide stronger footing if a dispute later arises. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-048",
+    "faq_id": "FAQ-048",
     "category": "small_business",
     "title": "Sales Tax",
     "question": "Do I have to collect sales tax on what I sell?",
     "answer": "Whether you must collect sales tax depends on what you sell, where your customers are located, and where your business has a tax presence, often called nexus. Most states tax sales of tangible goods, while taxation of services and digital products varies widely. Following a US Supreme Court decision, states can also require out-of-state sellers to collect sales tax once they exceed certain sales or transaction thresholds in that state. Businesses generally must register for a sales tax permit, charge the correct rate, file returns, and remit collected tax. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-049",
+    "faq_id": "FAQ-049",
     "category": "small_business",
     "title": "Partnership Disputes",
     "question": "What happens if my business partner and I can't agree anymore?",
     "answer": "How partnership disputes are resolved depends heavily on the governing documents, such as a partnership agreement, LLC operating agreement, or shareholder agreement. These documents often include provisions for voting deadlocks, mediation, arbitration, buy-sell rights, and dissolution procedures. Without a written agreement, default state law applies, which may force a costly dissolution or judicial intervention. Common remedies include negotiated buyouts, third-party valuations, or court-ordered dissolution, depending on the facts and the entity type. Strong, well-drafted agreements at the start of a venture significantly reduce these risks. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-050",
+    "faq_id": "FAQ-050",
     "category": "small_business",
     "title": "Closing A Business",
     "question": "How do I properly shut down my business?",
     "answer": "Closing a business involves more than locking the door, and skipping steps can lead to ongoing tax filings, fees, and personal liability. Owners typically need to formally dissolve the entity with the state, cancel licenses and permits, notify creditors, settle outstanding debts, and distribute remaining assets according to the governing documents. Final payroll, sales tax, and income tax returns generally must be filed, and the IRS and state agencies notified that the business has closed. Keeping records for several years after closure is also advisable for tax and legal purposes. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-051",
+    "faq_id": "FAQ-051",
     "category": "family_law",
     "title": "Divorce Process",
     "question": "What are the basic steps to getting a divorce?",
     "answer": "A divorce typically begins when one spouse files a petition with the appropriate state court and serves the other spouse, who then has a chance to respond. The parties exchange information about finances, debts, and other relevant matters, and try to reach agreement on issues like property division, support, and any parenting arrangements. If the parties agree on all issues, the case can often be finalized through an uncontested process; if not, the court will decide disputed matters after hearings or trial. Residency requirements, grounds, and procedures vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-052",
+    "faq_id": "FAQ-052",
     "category": "family_law",
     "title": "Child Custody",
     "question": "How do courts decide who gets custody of the kids?",
     "answer": "Courts generally decide custody based on the best interests of the child, weighing factors like each parent's relationship with the child, ability to provide a stable home, willingness to support the other parent's relationship, and any history of abuse or substance issues. Custody typically has two components: legal custody, which concerns major decision-making, and physical custody, which addresses where the child lives. Many states favor some form of shared arrangement when both parents are fit and able. The child's preference may be considered depending on age and maturity. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-053",
+    "faq_id": "FAQ-053",
     "category": "family_law",
     "title": "Child Support",
     "question": "How is child support calculated?",
     "answer": "Every state uses a formula or guideline to calculate child support, generally based on the parents' incomes, the number of children, and the amount of time each parent spends with the children. Additional factors often include healthcare costs, childcare expenses, and support obligations for other children. Courts can deviate from the guideline amount in certain circumstances, such as a child's special needs or extraordinary income disparities. Support orders can usually be modified later if there is a substantial change in circumstances. Formulas and procedures vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-054",
+    "faq_id": "FAQ-054",
     "category": "family_law",
     "title": "Spousal Support",
     "question": "Can I get alimony from my spouse?",
     "answer": "Alimony, also called spousal support or maintenance, may be awarded when one spouse needs financial support after divorce and the other has the ability to pay. Courts typically consider factors such as the length of the marriage, each spouse's income and earning capacity, contributions to the marriage including homemaking, age and health, and the standard of living established during the marriage. Awards may be temporary, rehabilitative to support retraining, or longer term in lengthy marriages. Alimony can often be modified or terminated upon remarriage or significant changes in circumstances. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-055",
+    "faq_id": "FAQ-055",
     "category": "family_law",
     "title": "Property Division",
     "question": "Who gets the house and other property in a divorce?",
     "answer": "Property division depends on whether your state follows community property or equitable distribution rules. Community property states generally treat assets and debts acquired during the marriage as jointly owned and split them roughly equally, while equitable distribution states divide marital property fairly, though not necessarily equally, based on various factors. Property owned before the marriage, inheritances, and gifts to one spouse are often considered separate, though they can lose that status if commingled. The marital home, retirement accounts, and businesses frequently require careful valuation. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-056",
+    "faq_id": "FAQ-056",
     "category": "family_law",
     "title": "Prenuptial Agreements",
     "question": "Are prenups actually enforceable?",
     "answer": "Prenuptial agreements are generally enforceable when they are in writing, signed voluntarily, and based on fair and full disclosure of each party's assets and debts. Courts may refuse to enforce agreements that are unconscionable, signed under duress, or that try to address matters the law does not allow, such as predetermining child custody or child support in ways contrary to the child's best interests. Each party ideally should have independent legal counsel and adequate time to review before signing. Specific requirements vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-057",
+    "faq_id": "FAQ-057",
     "category": "family_law",
     "title": "Adoption Process",
     "question": "What's involved in adopting a child?",
     "answer": "Adoption generally requires a legal proceeding that permanently transfers parental rights from the biological parents to the adoptive parents. The process typically involves a home study, background checks, and court approval, and may proceed through an agency, an attorney in a private placement, or through the foster care system. Stepparent and relative adoptions often have streamlined procedures. The biological parents' rights usually must be terminated voluntarily or by court order before an adoption can be finalized. Requirements, timelines, and costs vary significantly by state and type of adoption. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-058",
+    "faq_id": "FAQ-058",
     "category": "family_law",
     "title": "Domestic Violence",
     "question": "How do I get a restraining order against an abusive partner?",
     "answer": "Most states allow people experiencing domestic violence, harassment, or threats to seek a civil protection order, sometimes called a restraining order or order of protection. The process usually begins by filing a petition describing the abuse, after which a court may issue a temporary order without the other party present, followed by a full hearing where both sides can present evidence. Orders can require the abuser to stay away, stop contact, leave a shared home, and address temporary custody or support. Local domestic violence agencies and court self-help centers often assist with filings. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-059",
+    "faq_id": "FAQ-059",
     "category": "family_law",
     "title": "Paternity Establishment",
     "question": "How do I establish that someone is the legal father of my child?",
     "answer": "Paternity can usually be established voluntarily when both parents sign an acknowledgment of paternity, often at the hospital around the time of birth, or through a court order based on genetic testing. Establishing paternity creates legal rights and responsibilities, including child support, custody, visitation, inheritance, and access to medical history. Either parent, the child, or a state child support agency can typically open a paternity case. There are usually time limits for challenging a voluntary acknowledgment after it is signed. Procedures vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-060",
+    "faq_id": "FAQ-060",
     "category": "family_law",
     "title": "Name Changes",
     "question": "Can I change my child's last name without the other parent's consent?",
     "answer": "Changing a child's legal name typically requires a court petition and, in most states, notice to both legal parents. Courts decide based on the best interests of the child, considering factors like the strength of the child's relationship with each parent, how long the current name has been used, the child's preference depending on age, and any impact on identity or family ties. If the other parent objects, the requesting parent generally must show that the change benefits the child, not just one parent. Procedures and standards vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-061",
+    "faq_id": "FAQ-061",
     "category": "consumer_rights",
     "title": "Debt Collection",
     "question": "What can debt collectors legally do to get me to pay?",
     "answer": "Under the federal Fair Debt Collection Practices Act, third-party debt collectors are prohibited from harassing, threatening, or deceiving consumers when trying to collect a debt. They generally cannot call at unreasonable hours, contact you at work after being told not to, use obscene language, threaten arrest or violence, or misrepresent the amount owed. Collectors must identify themselves and, upon request, provide written verification of the debt. Many states have their own debt collection laws that extend protections to original creditors as well. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-062",
+    "faq_id": "FAQ-062",
     "category": "consumer_rights",
     "title": "Identity Theft",
     "question": "What should I do if someone steals my identity?",
     "answer": "If you discover your identity has been stolen, common first steps include placing a fraud alert or credit freeze with the major credit bureaus, reviewing your credit reports for unauthorized accounts, and filing a report with the Federal Trade Commission at IdentityTheft.gov. Filing a police report can also help when dealing with creditors and banks. You generally have the right to dispute fraudulent charges and accounts, and federal law limits your liability for unauthorized credit and debit card use, especially when reported promptly. Keeping detailed records of all communications is important. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-063",
+    "faq_id": "FAQ-063",
     "category": "consumer_rights",
     "title": "Defective Products",
     "question": "Can I sue if a product I bought hurt me or didn't work?",
     "answer": "Consumers injured by defective products may have claims under product liability law, which typically covers design defects, manufacturing defects, and failures to warn about known risks. Depending on the state, claims may proceed under theories of strict liability, negligence, or breach of warranty, and multiple parties in the chain of distribution can sometimes be held responsible. For products that simply do not work as promised, remedies usually flow from warranty law or consumer protection statutes rather than personal injury. Preserving the product and documenting the harm strengthens any claim. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-064",
+    "faq_id": "FAQ-064",
     "category": "consumer_rights",
     "title": "Warranty Claims",
     "question": "What's the difference between an express and an implied warranty?",
     "answer": "An express warranty is a specific promise about a product made by the seller or manufacturer, whether through advertising, packaging, or a written warranty document. An implied warranty arises automatically by law in most sales of goods and generally includes the implied warranty of merchantability, which means the product should work for its ordinary purpose, and sometimes the implied warranty of fitness for a particular purpose. Sellers can attempt to limit or disclaim implied warranties, though federal and state laws place restrictions on doing so, particularly for consumer products. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-065",
+    "faq_id": "FAQ-065",
     "category": "consumer_rights",
     "title": "Credit Report Errors",
     "question": "How do I fix mistakes on my credit report?",
     "answer": "Under the federal Fair Credit Reporting Act, you have the right to dispute inaccurate or incomplete information on your credit report directly with the credit reporting agency, which generally must investigate within a specified time frame. The bureau must contact the source of the information, review supporting documents you provide, and correct or delete inaccurate items. You can also dispute directly with the company that reported the information. If errors are not corrected, you may have legal remedies, including damages in some cases. Keeping copies of disputes and supporting documents is important. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-066",
+    "faq_id": "FAQ-066",
     "category": "consumer_rights",
     "title": "Unauthorized Charges",
     "question": "What happens if someone uses my credit card without permission?",
     "answer": "Federal law generally limits your liability for unauthorized credit card charges, and most major card issuers extend zero liability policies that go further. For debit cards, your potential liability depends on how quickly you report the unauthorized use, with prompt reporting providing the strongest protection. You typically should notify the card issuer or bank as soon as you spot the charges, in writing where possible, and dispute the transactions following the issuer's process. Banks must investigate disputes and, in many cases, provisionally credit your account during the investigation. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-067",
+    "faq_id": "FAQ-067",
     "category": "consumer_rights",
     "title": "Return Policies",
     "question": "Do stores have to give me a refund if I change my mind?",
     "answer": "Contrary to common belief, no general federal law requires merchants to accept returns or provide refunds for items you simply no longer want. Return rights largely depend on the store's own policy, which is usually enforceable if clearly disclosed at the time of sale. Some states require merchants to post their return or no-return policies and may impose default refund rules when no policy is posted. Separate consumer protections often apply when goods are defective, misrepresented, or sold through certain door-to-door or distance sales. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-068",
+    "faq_id": "FAQ-068",
     "category": "consumer_rights",
     "title": "Robocalls And Texts",
     "question": "Is it legal for companies to keep calling and texting me?",
     "answer": "The federal Telephone Consumer Protection Act restricts many unsolicited telemarketing calls, prerecorded messages, autodialed calls, and marketing text messages, generally requiring prior express consent for calls to cell phones. The Do Not Call Registry lets consumers reduce telemarketing calls, and callers must honor opt-out requests. Certain exceptions exist for informational calls, political messages, and contacts from organizations with which you have an existing relationship. Violations can carry statutory damages per call or text, and many states have additional restrictions. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-069",
+    "faq_id": "FAQ-069",
     "category": "consumer_rights",
     "title": "Deceptive Advertising",
     "question": "What can I do if a company lied about a product to get me to buy it?",
     "answer": "Federal and state consumer protection laws prohibit unfair and deceptive trade practices, including false advertising, hidden fees, and misleading product claims. Consumers harmed by deceptive practices may file complaints with the Federal Trade Commission, state attorney general, or local consumer protection agency, and many state statutes allow private lawsuits with potential damages, attorney's fees, or statutory penalties. Class actions are sometimes available when many consumers are affected by the same conduct. Documenting the advertising, your purchase, and the actual product strengthens any claim. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-070",
+    "faq_id": "FAQ-070",
     "category": "consumer_rights",
     "title": "Auto Lemon Laws",
     "question": "What can I do if I bought a car that keeps breaking down?",
     "answer": "Every state has some form of lemon law that provides remedies when a new vehicle has substantial defects that the manufacturer cannot repair after a reasonable number of attempts. Qualifying consumers may be entitled to a replacement vehicle, a refund, or other relief, often after going through a manufacturer arbitration program. Used vehicles receive more limited protection, though warranty law, the federal Magnuson-Moss Warranty Act, and state consumer protection statutes may still apply. Keeping detailed repair records and written communications with the dealer and manufacturer is essential. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-071",
+    "faq_id": "FAQ-071",
     "category": "traffic_and_driving",
     "title": "Traffic Tickets",
     "question": "Should I just pay my traffic ticket or fight it?",
     "answer": "Paying a traffic ticket is generally treated as an admission of guilt, which can add points to your driving record, raise insurance rates, and in some cases lead to license suspension if violations accumulate. Contesting the ticket gives you the opportunity to challenge the evidence, negotiate a reduction, or attend traffic school to avoid points where allowed. Some violations, especially serious ones like reckless driving or excessive speeding, can carry collateral consequences that make fighting the ticket more important. Procedures, fines, and point systems vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-072",
+    "faq_id": "FAQ-072",
     "category": "traffic_and_driving",
     "title": "DUI Stops",
     "question": "Do I have to take a breathalyzer if a cop pulls me over?",
     "answer": "Most states have implied consent laws, meaning that by driving on public roads you are deemed to have consented to chemical testing if lawfully arrested for driving under the influence. Refusing a post-arrest breath, blood, or urine test typically triggers automatic license suspension and may be used as evidence against you, even if you are not ultimately convicted. Preliminary roadside breath tests before arrest are treated differently in many states, and may be refused without the same penalties. Field sobriety tests are generally not legally required. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-073",
+    "faq_id": "FAQ-073",
     "category": "traffic_and_driving",
     "title": "License Suspension",
     "question": "What can cause my driver's license to be suspended?",
     "answer": "States can suspend or revoke driving privileges for a wide range of reasons, including accumulating too many points, DUI convictions, refusing chemical testing, driving without insurance, failure to appear in court, unpaid traffic fines, and in some states failure to pay child support. Some suspensions are administrative and handled by the motor vehicle agency, while others result from criminal convictions. Drivers often have the right to a hearing to contest a suspension and may qualify for a restricted or hardship license for work, school, or medical needs. Rules vary significantly by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-074",
+    "faq_id": "FAQ-074",
     "category": "traffic_and_driving",
     "title": "Car Accidents",
     "question": "What should I do right after a car accident?",
     "answer": "After ensuring everyone is safe and calling 911 if anyone is injured, drivers generally should move vehicles out of traffic when possible, exchange license, registration, and insurance information, and document the scene with photos and notes. Most states require reporting accidents that involve injury, death, or property damage above a certain threshold to police or the motor vehicle agency. Avoid admitting fault at the scene, since liability determinations involve many factors. Notifying your insurance company promptly is usually required by your policy. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-075",
+    "faq_id": "FAQ-075",
     "category": "traffic_and_driving",
     "title": "Insurance Requirements",
     "question": "What kind of car insurance am I legally required to have?",
     "answer": "Nearly every state requires drivers to carry some form of financial responsibility, most commonly through auto liability insurance covering injuries and property damage you cause to others. Many states also require uninsured or underinsured motorist coverage, personal injury protection, or medical payments coverage, and a smaller group are no-fault states with their own requirements. Lenders typically require comprehensive and collision coverage on financed vehicles, even though state law usually does not. Driving without required coverage can lead to fines, license suspension, and personal liability for damages. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-076",
+    "faq_id": "FAQ-076",
     "category": "traffic_and_driving",
     "title": "Police Searches",
     "question": "Can a police officer search my car during a traffic stop?",
     "answer": "Officers generally need probable cause, a valid warrant, your consent, or another recognized exception to search a vehicle. During a routine traffic stop, an officer can usually observe items in plain view, ask questions, and conduct limited safety actions, but a full search of the vehicle typically requires more justification. Drivers generally have the right to decline consent to a search, though declining does not guarantee a search will not occur if the officer believes another basis exists. Whether a search was lawful is often litigated later in court. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-077",
+    "faq_id": "FAQ-077",
     "category": "traffic_and_driving",
     "title": "Hit And Run",
     "question": "What happens if I leave the scene of an accident?",
     "answer": "All states require drivers involved in accidents to stop, render reasonable aid, and exchange information, with stricter duties when there is injury or death. Leaving the scene, commonly called a hit and run, can result in criminal charges that increase in severity when people are hurt, along with license suspension and significant civil liability. Even minor accidents with parked cars typically require leaving a note with contact and insurance information and notifying authorities where required. Penalties and reporting thresholds vary by state. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-078",
+    "faq_id": "FAQ-078",
     "category": "traffic_and_driving",
     "title": "Reckless Driving",
     "question": "What's the difference between reckless driving and a regular speeding ticket?",
     "answer": "Reckless driving is generally a more serious offense than a routine traffic infraction and often involves driving with willful or wanton disregard for the safety of people or property. It can include excessive speeding, aggressive maneuvers, racing, or other dangerous behavior, and is treated as a criminal offense in many states rather than a simple infraction. Consequences may include jail time, large fines, license suspension, and a permanent criminal record. Some states classify high-speed violations as reckless driving automatically. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-079",
+    "faq_id": "FAQ-079",
     "category": "traffic_and_driving",
     "title": "Commercial Drivers",
     "question": "How are the rules different if I have a CDL?",
     "answer": "Holders of a commercial driver's license are held to stricter standards than regular drivers, both on and off duty. Lower blood alcohol thresholds apply when operating commercial vehicles, and many serious traffic offenses can lead to disqualification of the CDL even if committed in a personal vehicle. Federal regulations govern hours of service, vehicle inspections, drug and alcohol testing, and medical certification for commercial drivers. Violations can affect employment, since employers must check driving records and report certain incidents. This is general information and not legal advice; consult a licensed attorney about your specific situation."
   },
   {
-    "id": "FAQ-080",
+    "faq_id": "FAQ-080",
     "category": "traffic_and_driving",
     "title": "Expunging Records",
     "question": "Can I get an old traffic or DUI conviction off my record?",

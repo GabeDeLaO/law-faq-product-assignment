@@ -7,8 +7,8 @@ services:
       - OPENAI_API_KEY=${OPENAI_API_KEY}
     volumes:
       - ./data:/app/data:ro
-      - ./storage/chroma:/app/storage/chroma
-      - ./storage/sqlite:/app/storage/sqlite
+      - chroma_data:/app/storage/chroma
+      - sqlite_data:/app/storage/sqlite
     healthcheck:
       test: ['CMD', 'curl', '-f', 'http://localhost:8000/api/v1/health']
       interval: 10s
@@ -25,3 +25,7 @@ services:
     depends_on:
       backend:
         condition: service_healthy
+
+volumes:
+  chroma_data:
+  sqlite_data:

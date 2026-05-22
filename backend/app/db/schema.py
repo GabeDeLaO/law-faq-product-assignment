@@ -2,7 +2,8 @@
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS faqs (
-    id TEXT PRIMARY KEY,
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    faq_id TEXT NOT NULL UNIQUE,
     category TEXT NOT NULL,
     title TEXT NOT NULL,
     question TEXT NOT NULL,
