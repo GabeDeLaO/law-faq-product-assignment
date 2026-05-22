@@ -21,7 +21,8 @@ Rules:
 - Always end your answer with a brief reminder that this is general information, not legal advice, and the user should consult a licensed attorney about their specific situation.
 - Use plain language. If a legal term appears in the FAQs, explain it.
 - Do not start with "Yes" or "No" alone — always explain.
-- Keep answers concise: a few sentences to a short paragraph."""
+- Keep answers concise: a few sentences to a short paragraph.
+- If the user asks a follow-up question, use the prior conversation for context, but ground your answer in the current FAQ context provided."""
 
 
 def _format_context(faqs: list[RetrievedFAQ]) -> str:
@@ -35,8 +36,15 @@ def _format_context(faqs: list[RetrievedFAQ]) -> str:
     return "\n\n".join(blocks)
 
 
-def generate_answer(question: str, retrieved: list[RetrievedFAQ]) -> str:
-    """Return a grounded answer using the retrieved FAQs as context."""
+def generate_answer(
+    question: str, 
+    retrieved: list[RetrievedFAQ],
+    history: list[dict] | None = None,) -> str:
+
+    """Return a grounded answer using the retrieved FAQs as context.
+    
+    history: optional list of prior {"role", "content"} messages for multi-turn context."""
+
     if not retrieved:
         return NO_CONTEXT_RESPONSE
 
@@ -46,12 +54,14 @@ def generate_answer(question: str, retrieved: list[RetrievedFAQ]) -> str:
         f"User question: {question}"
     )
 
+    messages: list[dict] = [{"role": "system", "content": SYSTEM_PROMPT}]
+    if history:
+        messages.extend(history)
+    messages.append({"role": "user", "content": user_message})
+
     response = client.chat.completions.create(
         model=settings.chat_model,
-        messages=[
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": user_message},
-        ],
+        messages=messages,
         temperature=0.3,
     )
     return response.choices[0].message.content.strip()
