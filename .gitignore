@@ -17,9 +17,3 @@ dist/
 .vscode/
 .idea/
 .DS_Store
-
-# Project-specific
-storage/chroma/*
-storage/sqlite/*
-!storage/chroma/.gitkeep
-!storage/sqlite/.gitkeep
