@@ -9,6 +9,9 @@ class Settings(BaseSettings):
     chroma_collection_name: str = "legal_faqs"
     embedding_model: str = "text-embedding-3-small"
 
+    retrieval_top_k: int = 2
+    retrieval_min_score: float = 0.4
+
     model_config = SettingsConfigDict(
         env_file=".env", 
         extra="ignore",
